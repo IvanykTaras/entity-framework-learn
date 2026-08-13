@@ -1,5 +1,7 @@
 .DS_Store
 bin
 obj
-Pizzas.db-shm
-Pizzas.db-wal
+**/bin
+**/obj
+**/blogging.db-shm
+**/blogging.db-wal
